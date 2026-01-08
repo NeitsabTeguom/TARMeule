@@ -1,0 +1,4 @@
+node_modules/
+config/souscriptions/
+config/topics/
+.env
